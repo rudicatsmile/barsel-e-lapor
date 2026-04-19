@@ -1,0 +1,10 @@
+SELECT
+  `id_user`,
+  `username`,
+  `password`,
+  `id_role`,
+  `id_skpd`,
+  `status`,
+  `id_satker`
+FROM
+  `tb_user`

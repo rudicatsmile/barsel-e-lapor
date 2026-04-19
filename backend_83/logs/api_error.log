@@ -1,0 +1,34 @@
+[25-Feb-2026 19:42:51 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:43:07 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:43:07 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:51:15 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[25-Feb-2026 19:51:15 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:51:15 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[25-Feb-2026 19:51:15 Asia/Jakarta] Parameters: username=creator
+[25-Feb-2026 19:51:15 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[25-Feb-2026 19:51:15 Asia/Jakarta] Attempting login for username: creator
+[25-Feb-2026 19:51:15 Asia/Jakarta] User found. ID: 1
+[25-Feb-2026 19:51:15 Asia/Jakarta] Password verified using double base64 (legacy method)
+[25-Feb-2026 19:51:42 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:52:06 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root
+[25-Feb-2026 19:52:07 Asia/Jakarta] Connecting to database: mysql:host=localhost;port=3306;dbname=bb_perbendaharaan_digiped;charset=utf8mb4 with user: root

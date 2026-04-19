@@ -1,0 +1,201 @@
+[26-Feb-2026 07:09:33 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator
+    [password] => ********
+    [remember_me] => 
+)
+
+[26-Feb-2026 07:09:33 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[26-Feb-2026 07:09:33 Asia/Jakarta] Parameters: username=creator
+[26-Feb-2026 07:09:33 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[26-Feb-2026 07:09:33 Asia/Jakarta] Attempting login for username: creator
+[26-Feb-2026 07:09:33 Asia/Jakarta] User found. ID: 1
+[26-Feb-2026 07:09:33 Asia/Jakarta] Password verified using double base64 (legacy method)
+[08-Mar-2026 22:11:40 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[08-Mar-2026 22:11:40 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[08-Mar-2026 22:11:40 Asia/Jakarta] Parameters: username=creator
+[08-Mar-2026 22:11:40 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[08-Mar-2026 22:11:40 Asia/Jakarta] Attempting login for username: creator
+[08-Mar-2026 22:11:40 Asia/Jakarta] User found. ID: 1
+[08-Mar-2026 22:11:40 Asia/Jakarta] Password verified using double base64 (legacy method)
+[08-Mar-2026 23:16:22 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[08-Mar-2026 23:16:22 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[08-Mar-2026 23:16:22 Asia/Jakarta] Parameters: username=creator
+[08-Mar-2026 23:16:22 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[08-Mar-2026 23:16:22 Asia/Jakarta] Attempting login for username: creator
+[08-Mar-2026 23:16:22 Asia/Jakarta] User found. ID: 1
+[08-Mar-2026 23:16:22 Asia/Jakarta] Password verified using double base64 (legacy method)
+[08-Mar-2026 23:27:26 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[08-Mar-2026 23:27:26 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[08-Mar-2026 23:27:37 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[08-Mar-2026 23:27:37 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[08-Mar-2026 23:27:41 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[08-Mar-2026 23:27:41 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[08-Mar-2026 23:48:01 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[08-Mar-2026 23:48:01 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[08-Mar-2026 23:48:09 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[08-Mar-2026 23:48:09 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[08-Mar-2026 23:57:48 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[08-Mar-2026 23:57:48 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[08-Mar-2026 23:57:53 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[08-Mar-2026 23:57:53 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[08-Mar-2026 23:58:19 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[08-Mar-2026 23:58:19 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[08-Mar-2026 23:58:33 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[08-Mar-2026 23:58:33 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[08-Mar-2026 23:59:59 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[08-Mar-2026 23:59:59 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[09-Mar-2026 06:27:10 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 06:27:10 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 06:58:48 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 06:58:48 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 07:05:14 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 07:05:14 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 07:11:04 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 07:11:04 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 07:16:01 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[09-Mar-2026 07:16:01 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[09-Mar-2026 07:16:01 Asia/Jakarta] Parameters: username=creator
+[09-Mar-2026 07:16:01 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[09-Mar-2026 07:16:01 Asia/Jakarta] Attempting login for username: creator
+[09-Mar-2026 07:16:01 Asia/Jakarta] User found. ID: 1
+[09-Mar-2026 07:16:01 Asia/Jakarta] Password verified using double base64 (legacy method)
+[09-Mar-2026 07:16:05 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"0","page":"1","limit":"20"}
+[09-Mar-2026 07:16:05 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '0', Limit: 20, Offset: 0
+[09-Mar-2026 07:16:15 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 07:16:15 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 08:16:43 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 08:16:43 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[09-Mar-2026 08:18:57 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[09-Mar-2026 08:18:57 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[09-Mar-2026 08:18:57 Asia/Jakarta] Parameters: username=creator
+[09-Mar-2026 08:18:57 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[09-Mar-2026 08:18:57 Asia/Jakarta] Attempting login for username: creator
+[09-Mar-2026 08:18:57 Asia/Jakarta] User found. ID: 1
+[09-Mar-2026 08:18:57 Asia/Jakarta] Password verified using double base64 (legacy method)
+[09-Mar-2026 08:19:06 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[09-Mar-2026 08:19:06 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
+[10-Mar-2026 07:10:35 Asia/Jakarta] JWT Error: Authorization header not found. Dumping _SERVER keys: PATH, SYSTEMROOT, COMSPEC, PATHEXT, WINDIR, SYSTEMDRIVE, TEMP, TMP, PHPRC, PHP_FCGI_MAX_REQUESTS, _FCGI_SHUTDOWN_EVENT_, SCRIPT_NAME, REQUEST_URI, QUERY_STRING, REQUEST_METHOD, SERVER_PROTOCOL, GATEWAY_INTERFACE, REMOTE_PORT, SCRIPT_FILENAME, SERVER_ADMIN, CONTEXT_DOCUMENT_ROOT, CONTEXT_PREFIX, REQUEST_SCHEME, DOCUMENT_ROOT, REMOTE_ADDR, SERVER_PORT, SERVER_ADDR, SERVER_NAME, SERVER_SOFTWARE, SERVER_SIGNATURE, SystemRoot, HTTP_X_FORWARDED_PROTO, HTTP_X_FORWARDED_FOR, CONTENT_TYPE, HTTP_CONNECTION, HTTP_CF_WARP_TAG_ID, HTTP_CF_VISITOR, HTTP_CF_RAY, HTTP_CF_IPCOUNTRY, HTTP_CF_CONNECTING_IP, HTTP_CDN_LOOP, HTTP_ACCEPT_ENCODING, HTTP_ACCEPT, HTTP_USER_AGENT, HTTP_HOST, HTTP_AUTHORIZATION, FCGI_ROLE, PHP_SELF, REQUEST_TIME_FLOAT, REQUEST_TIME
+[10-Mar-2026 08:24:17 Asia/Jakarta] Processed Input: Array
+(
+    [username] => creator 
+    [password] => ********
+    [remember_me] => 
+)
+
+[10-Mar-2026 08:24:17 Asia/Jakarta] SQL Query: SELECT * FROM ta_user WHERE username = :username LIMIT 1
+[10-Mar-2026 08:24:17 Asia/Jakarta] Parameters: username=creator
+[10-Mar-2026 08:24:17 Asia/Jakarta] User found: Array
+(
+    [idt] => 1
+    [username] => creator
+    [password] => TlRVMU5UVT0=
+    [nama] => Creator
+    [admtype] => 0
+    [kdunit] => 262
+    [active] => Y
+    [recorded] => 2025-05-13 23:38:12
+    [pencatat] => Creator
+    [aplikasi] => 
+    [nik] => 6202052108890002
+)
+
+[10-Mar-2026 08:24:17 Asia/Jakarta] Attempting login for username: creator
+[10-Mar-2026 08:24:17 Asia/Jakarta] User found. ID: 1
+[10-Mar-2026 08:24:17 Asia/Jakarta] Password verified using double base64 (legacy method)
+[10-Mar-2026 08:24:26 Asia/Jakarta] Realisasi APBD Request: {"tahun":"2025","periode":"1","page":"1","limit":"20"}
+[10-Mar-2026 08:24:26 Asia/Jakarta] Query Params - Tahun: '2025', Periode: '1', Limit: 20, Offset: 0
