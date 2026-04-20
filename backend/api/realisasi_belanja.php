@@ -27,7 +27,7 @@ if (!$tokenData) {
 $tahun = isset($_GET['tahun']) ? trim((string) $_GET['tahun']) : '';
 $periode = isset($_GET['periode']) ? trim((string) $_GET['periode']) : '';
 $page = isset($_GET['page']) ? (int) $_GET['page'] : 1;
-$limit = isset($_GET['limit']) ? (int) $_GET['limit'] : 20;
+$limit = isset($_GET['limit']) ? (int) $_GET['limit'] : 40;
 $offset = ($page - 1) * $limit;
 
 if ($tahun === '' || $periode === '') {
@@ -43,7 +43,7 @@ try {
     $database = new Database();
     $db = $database->getConnection();
 
-    $query = "SELECT 
+    $query_old = "SELECT 
                 u.kode as kode_unit,
                 u.deskripsi as nama_unit,
                 COALESCE(SUM(a.jumlah), 0) as apbd,
@@ -64,6 +64,31 @@ try {
                   AND MID(referensi, LOCATE('.', referensi) + 1, 3) REGEXP '^[0-9]{3}$'
                   AND MID(referensi, LOCATE('.', referensi, LOCATE('.', referensi) + 1) + 1, 4) REGEXP '^[0-9]{4}$'
                   AND MID(referensi, LOCATE('.', referensi, LOCATE('.', referensi) + 1) + 1, 4) = :tahun_belanja
+                GROUP BY kdunit, periode
+              ) b ON b.kdunit = u.kode
+              GROUP BY u.kode, u.deskripsi
+              ORDER BY u.kode
+              LIMIT :limit OFFSET :offset";
+
+    $query = "SELECT 
+                u.kode as kode_unit,
+                u.deskripsi as nama_unit,
+                COALESCE(SUM(a.jumlah), 0) as apbd,
+                GREATEST(0, COALESCE(b.realisasi, 0)) as realisasi
+              FROM ta_unit u
+              LEFT JOIN ta_apbd a ON a.kdunit = u.kode
+                AND a.periode = :tahun
+                AND a.apbd = :periode
+              LEFT JOIN (
+                SELECT 
+                    SUBSTRING_INDEX(SUBSTRING_INDEX(referensi, '.', 5), '.', -4) AS kdunit,
+                    SUBSTRING_INDEX(SUBSTRING_INDEX(referensi, '.', 6), '.', -1) AS periode,
+                  SUM(nilaibelanja) as realisasi
+                FROM ta_payment_upload_belanja
+                WHERE referensi IS NOT NULL
+                  AND nilaibelanja IS NOT NULL
+                  AND LENGTH(referensi) >= 13
+                  AND MID(referensi,17,4) = :tahun_belanja
                 GROUP BY kdunit, periode
               ) b ON b.kdunit = u.kode
               GROUP BY u.kode, u.deskripsi
@@ -115,4 +140,3 @@ try {
         'error' => $e->getMessage()
     ]);
 }
-?>
