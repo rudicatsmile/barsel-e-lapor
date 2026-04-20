@@ -309,7 +309,7 @@ class ApiProvider {
     required String tahun,
     required String periode,
     int page = 1,
-    int limit = 40,
+    int limit = 20,
     CancelToken? cancelToken,
   }) async {
     return await _dio.get(

@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../data/models/realisasi_apbd_model.dart';
 import '../../data/models/realisasi_apbd_detail_model.dart';
@@ -28,16 +29,31 @@ class RealisasiBelanjaController extends GetxController {
   final int limit = 20;
   CancelToken? _cancelToken;
 
+  final ScrollController scrollController = ScrollController();
+  static const double _scrollThreshold = 300.0;
+
   @override
   void onInit() {
     super.onInit();
+    scrollController.addListener(_onScroll);
     fetchFilterOptions();
   }
 
   @override
   void onClose() {
+    scrollController.removeListener(_onScroll);
+    scrollController.dispose();
     _cancelToken?.cancel();
     super.onClose();
+  }
+
+  void _onScroll() {
+    if (!scrollController.hasClients) return;
+    final maxScroll = scrollController.position.maxScrollExtent;
+    final currentScroll = scrollController.position.pixels;
+    if (maxScroll - currentScroll <= _scrollThreshold) {
+      loadMore();
+    }
   }
 
   Future<void> fetchFilterOptions() async {
@@ -92,6 +108,7 @@ class RealisasiBelanjaController extends GetxController {
       Get.snackbar('Validasi', 'Tahun dan periode wajib dipilih');
       return;
     }
+    _cancelToken?.cancel('New search');
     currentPage.value = 1;
     hasMore.value = true;
     await fetchData();
@@ -101,12 +118,16 @@ class RealisasiBelanjaController extends GetxController {
     if (isLoadingData.value || !_isFilterValid()) {
       return;
     }
-
     isLoadingData.value = true;
     errorMessage.value = '';
-    _cancelToken?.cancel('New request');
+    if (currentPage.value == 1) {
+      _cancelToken?.cancel('New search');
+    }
     _cancelToken = CancelToken();
+    await _fetchDataInner();
+  }
 
+  Future<void> _fetchDataInner() async {
     try {
       final response = await apiProvider.getRealisasiBelanja(
         tahun: selectedTahun.value,
@@ -167,16 +188,18 @@ class RealisasiBelanjaController extends GetxController {
   }
 
   Future<void> loadMore() async {
-    if (!isLoadingData.value && hasMore.value) {
-      currentPage.value++;
-      await fetchData();
-    }
+    if (isLoadingData.value || !hasMore.value) return;
+    isLoadingData.value = true;
+    currentPage.value++;
+    _cancelToken = CancelToken();
+    await _fetchDataInner();
   }
 
   Future<void> onRefresh() async {
     if (!_isFilterValid()) {
       return;
     }
+    _cancelToken?.cancel('Refresh');
     currentPage.value = 1;
     hasMore.value = true;
     await fetchData();

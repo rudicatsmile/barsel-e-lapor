@@ -161,17 +161,18 @@ class RealisasiBelanjaPage extends GetView<RealisasiBelanjaController> {
     return RefreshIndicator(
       onRefresh: controller.onRefresh,
       child: ListView.builder(
-        itemCount:
-            controller.dataList.length + (controller.hasMore.value ? 1 : 0),
+        controller: controller.scrollController,
+        itemCount: controller.dataList.length +
+            (controller.hasMore.value && controller.isLoadingData.value
+                ? 1
+                : 0),
         itemBuilder: (context, index) {
           if (index == controller.dataList.length) {
-            controller.loadMore();
             return const Padding(
               padding: EdgeInsets.all(10),
               child: Center(child: CircularProgressIndicator()),
             );
           }
-
           final item = controller.dataList[index];
           return Card(
             margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
